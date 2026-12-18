@@ -1,0 +1,30 @@
+# Project-scoped Archon config
+# Inherits defaults from ~/.archon/config.yaml.
+# Reference: https://archon.diy/reference/configuration/
+#
+# Examples:
+#   assistants:
+#     claude:
+#       model: sonnet
+#   docs:
+#     path: docs
+assistant: claude
+
+assistants:
+  claude:
+    model: inherit
+    settingSources:
+      - project
+
+tiers:
+  small:
+    provider: claude
+    model: nvidia/nemotron-3-ultra-550b-a55b
+
+  medium:
+    provider: claude
+    model: nvidia/nemotron-3-ultra-550b-a55b
+
+  large:
+    provider: claude
+    model: nvidia/nemotron-3-ultra-550b-a55b

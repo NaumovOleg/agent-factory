@@ -1,0 +1,6 @@
+.claude/settings
+.env
+.env.*
+.archon/.env
+*/.env
+./.env
